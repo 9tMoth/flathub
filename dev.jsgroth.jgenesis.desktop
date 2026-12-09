@@ -6,6 +6,6 @@ Name=jgenesis
 Comment=Cross-platform multi-console emulator supporting a number of 8-bit and 16-bit gaming consoles.
 Categories=Game;Emulator;
 
-Icon=jgenesis
-Exec=jgenesis
+Icon=dev.jsgroth.jgenesis
+Exec=jgenesis %f
 Terminal=false

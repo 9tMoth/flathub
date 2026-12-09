@@ -26,9 +26,15 @@ modules:
         url: https://github.com/jsgroth/jgenesis
         tag: v0.15.1
         commit: bb4fccd03d1195c5ee7bfae39d384884dba88042
+      - type: file
+        path: dev.jsgroth.jgenesis.desktop
+      - type: file
+        path: dev.jsgroth.jgenesis.metainfo.xml
     build-commands:
       - cargo --offline build --profile release-lto --features sdl3-static-link
       - install -Dm755 target/release-lto/jgenesis /app/bin/jgenesis
-      - install -Dm644 frontend/256x256.png /app/share/icons/hicolor/256x256/apps/jgenesis.png
+      - install -Dm644 frontend/256x256.png /app/share/icons/hicolor/256x256/apps/dev.jsgroth.jgenesis.png
+      - install -m644 -D dev.jsgroth.jgenesis.desktop -t /app/share/applications
+      - install -m644 -D dev.jsgroth.jgenesis.metainfo.xml -t /app/share/metainfo
     modules:
       - rustup-1.100.0.json
