@@ -25,6 +25,7 @@ modules:
       - type: git
         url: https://github.com/jsgroth/jgenesis
         tag: v0.15.1
+        commit: bb4fccd03d1195c5ee7bfae39d384884dba88042
     build-commands:
       - cargo --offline build --profile release-lto --features sdl3-static-link
       - install -Dm755 target/release-lto/jgenesis /app/bin/jgenesis
