@@ -1,0 +1,33 @@
+id: dev.jsgroth.jgenesis
+runtime: org.freedesktop.Platform
+runtime-version: "26.08"
+sdk: org.freedesktop.Sdk
+command: jgenesis
+# TODO: Uncomment this when the SDK extension gets updated to Rust >=1.100
+# sdk-extensions:
+#   - org.freedesktop.Sdk.Extension.rust-stable
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --device=dri
+  - --socket=pulseaudio
+modules:
+  - name: "jgenesis"
+    buildsystem: simple
+    build-options:
+      append-path: /var/lib/rustup/bin
+      env:
+        RUSTUP_HOME: /var/lib/rustup
+        CARGO_HOME: /run/build/jgenesis/cargo
+    sources:
+      - "cargo-sources.json"
+      - type: git
+        url: https://github.com/jsgroth/jgenesis
+        tag: v0.15.1
+    build-commands:
+      - cargo --offline build --profile release-lto --features sdl3-static-link
+      - install -Dm755 target/release-lto/jgenesis /app/bin/jgenesis
+      - install -Dm644 frontend/256x256.png /app/share/icons/hicolor/256x256/apps/jgenesis.png
+    modules:
+      - rustup-1.100.0.json

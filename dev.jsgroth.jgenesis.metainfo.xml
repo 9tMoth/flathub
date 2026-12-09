@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.jsgroth.jgenesis</id>
+  
+  <name>jgenesis</name>
+  <summary>Cross-platform multi-console emulator supporting a number of 8-bit and 16-bit gaming consoles.</summary>
+  <developer id="dev.jsgroth">
+    <name>jsgroth</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>gamepad</control>
+  </supports>
+  
+  <description>
+    <p>jgenesis is a multi-console emulator written in Rust. It supports emulation for the following consoles: </p>
+    <ul>
+      <li>Sega Genesis / Mega Drive</li>
+      <li>Sega CD / Mega CD</li>
+      <li>Sega 32X / Mega 32X</li>
+      <li>SG-1000</li>
+      <li>Sega Master System / Mark III</li>
+      <li>Game Gear</li>
+      <li>Nintendo Entertainment System (NES) / Famicom</li>
+      <li>Super Nintendo Entertainment System (SNES) / Super Famicom</li>
+      <li>Game Boy / Game Boy Color</li>
+      <li>Game Boy Advance</li>
+      <li>PC Engine / TurboGrafx-16, including CD-ROM² / TurboGrafx CD</li>
+    </ul>
+    <p>Other features: </p>
+    <ul>
+      <li>GPU-based renderer with integer prescaling and optional linear interpolation</li>
+      <li>Configurable pixel aspect ratio for each console with several different options: accurate to original hardware/TVs, square pixels, and stretched to fill the window</li>
+      <li>Support for the Sega Master System FM sound unit expansion</li>
+      <li>Support for the Sega Genesis SVP chip, used in <em>Virtua Racing</em></li>
+      <li>Support for the most common NES mappers, plus a number of less common mappers</li>
+      <li>Support for most SNES coprocessors (e.g. Super FX, SA-1, DSP-1, CX4, S-DD1, SPC7110)</li>
+      <li>Support for both 3-button and 6-button Genesis controllers</li>
+      <li>Support for keyboard controls and DirectInput gamepad controls</li>
+      <li>Save states, fast forward, and rewind</li>
+      <li>Some simple horizontal blur and naive anti-dither shaders for blending dithered pixel patterns, which were extremely common on these consoles due to limited color palettes and lack of hardware-supported transparency</li>
+      <li>Optional CPU overclocking for Sega Master System, Game Gear, and Genesis emulation</li>
+      <li>Optional 2-4x GSU overclocking for SNES Super FX games</li>
+      <li>Can run the Titan Overdrive and Titan Overdrive 2 demos for the Mega Drive</li>
+    </ul>
+  </description>
+  
+  <launchable type="desktop-id">dev.jsgroth.jgenesis.desktop</launchable>
+  <content_rating type="oars-1.1" />
+
+  <url type="bugtracker">https://github.com/jsgroth/jgenesis/issues</url>
+  <url type="homepage">https://jsgroth.dev/</url>
+  <url type="vcs-browser">https://github.com/jsgroth/jgenesis</url>
+</component>
