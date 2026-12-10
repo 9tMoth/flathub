@@ -52,7 +52,36 @@
   <launchable type="desktop-id">dev.jsgroth.jgenesis.desktop</launchable>
   <content_rating type="oars-1.1" />
 
+  <screenshots>
+    <screenshot type="default">
+      <image>screenshot0.png</image>
+      <caption>Main menu</caption>
+    </screenshot>
+    <screenshot>
+      <image>screenshot1.png</image>
+      <caption>Playing Sonic The Hedgehog 2 (Sega Genesis)</caption>
+    </screenshot>
+    <screenshot>
+      <image>screenshot2.png</image>
+      <caption>Playing Virtua Racing (Sega Genesis)</caption>
+    </screenshot>
+    <screenshot>
+      <image>screenshot3.png</image>
+      <caption>Playing Final Fight (SNES)</caption>
+    </screenshot>
+    <screenshot>
+      <image>screenshot4.png</image>
+      <caption>Playing Alex Kidd in Miracle World (Sega Master System)</caption>
+    </screenshot>
+  </screenshots>
+
   <url type="bugtracker">https://github.com/jsgroth/jgenesis/issues</url>
   <url type="homepage">https://jsgroth.dev/</url>
   <url type="vcs-browser">https://github.com/jsgroth/jgenesis</url>
+
+  <releases>
+    <release version="0.15.1" date="2026-11-23">
+      <url type="details">https://github.com/jsgroth/jgenesis/releases/tag/v0.15.1</url>
+    </release>
+  </releases>
 </component>
